@@ -1,0 +1,16 @@
+.card.Active {
+    background-color: green;
+}
+
+.card.Warning {
+    background-color: yellow;
+}
+
+.card.Critical {
+    background-color: red;
+}
+
+p,
+h1 {
+    color: black;
+}
