@@ -1,0 +1,24 @@
+// 1. Calculăm direct din array-ul de dispozitive (fără alt state)
+const activeCount = device.filter(dev => dev.status === "Active").length;
+const criticalCount = device.filter(dev => dev.status === "Critical").length;
+
+// 2. Funcția de reset (simplă, aduce starea la datele inițiale)
+const handleReset = () => {
+  setDevice(data);
+};
+
+return (
+  <>
+    <div className="da">
+      <p>Active: {activeCount}</p>
+      <p>Critical: {criticalCount}</p>
+      <button onClick={handleReset}>Reset</button>
+    </div>
+
+    <div className="devices-container">
+        {device.map((dev) => (
+          <Device key={dev.id} {...dev} />
+        ))}
+    </div>
+  </>
+);
